@@ -1,5 +1,7 @@
 # Testing markdown
 
-[//]: # (This may be the most platform independent comment)
+[//]: # (tag::helloMethod)
 
 what can i do?
+
+[//]: # (end::helloMethod)
